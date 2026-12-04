@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ff0ff"/>
+      <stop offset="0.28" stop-color="#3ec3e8"/>
+      <stop offset="0.62" stop-color="#1466b8"/>
+      <stop offset="1" stop-color="#062a5e"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eaffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#eaffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe9b8"/>
+      <stop offset="1" stop-color="#d9a95f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#water)"/>
+  <g opacity="0.55">
+    <polygon points="120,0 260,0 430,1500 300,1500" fill="url(#ray)"/>
+    <polygon points="520,0 640,0 620,1450 500,1450" fill="url(#ray)"/>
+    <polygon points="820,0 960,0 800,1480 690,1480" fill="url(#ray)"/>
+  </g>
+  <path d="M0 1500 Q180 1430 360 1490 T720 1470 T1080 1500 L1080 1920 L0 1920Z" fill="url(#sand)" opacity="0.9"/>
+  <g fill="#2a1f5e" opacity="0.35">
+    <path d="M0 1250 Q120 1180 220 1260 T420 1240 L420 1500 L0 1500Z"/>
+    <path d="M1080 1210 Q960 1140 860 1240 T680 1220 L680 1500 L1080 1500Z"/>
+  </g>
+  <g stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M90 1500 Q60 1380 110 1300 M130 1500 Q160 1400 120 1320" stroke="#2f8f5a" stroke-width="18"/>
+    <path d="M980 1500 Q1020 1390 970 1300 M940 1500 Q900 1420 950 1340" stroke="#2f8f5a" stroke-width="16"/>
+  </g>
+  <g>
+    <path d="M60 1500 Q40 1420 90 1380 Q120 1420 120 1500Z" fill="#ff7aa2"/>
+    <path d="M150 1500 Q130 1400 190 1360 Q230 1420 220 1500Z" fill="#ff9a5c"/>
+    <path d="M240 1500 Q240 1420 300 1400 Q330 1450 310 1500Z" fill="#c86bff"/>
+    <path d="M840 1500 Q860 1410 920 1390 Q960 1440 940 1500Z" fill="#ff9a5c"/>
+    <path d="M930 1500 Q950 1430 1010 1410 Q1040 1460 1020 1500Z" fill="#ff7aa2"/>
+    <path d="M760 1500 Q760 1440 800 1420 Q830 1460 820 1500Z" fill="#7ce0c0"/>
+  </g>
+  <g fill="#ffeaff" opacity="0.5">
+    <circle cx="240" cy="420" r="10"/><circle cx="760" cy="300" r="7"/><circle cx="900" cy="620" r="12"/>
+    <circle cx="180" cy="760" r="6"/><circle cx="560" cy="240" r="5"/><circle cx="1000" cy="980" r="9"/>
+    <circle cx="80" cy="1040" r="7"/><circle cx="420" cy="900" r="5"/>
+  </g>
+</svg>
